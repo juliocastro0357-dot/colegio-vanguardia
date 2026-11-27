@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colegio Vanguardia | Colegio Privado en Mexicali (Maternal a Secundaria)</title>
+  <meta name="description" content="Colegio Vanguardia en Mexicali: educación integral desde Maternal hasta Secundaria con excelencia académica, disciplina, valores y calidez humana." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>📍 Av. Francisco I. Madero 1969, Colonia Nueva, 21100 Mexicali, B.C.</span>
+      <span>🕒 Abierto · Cierra a las 4:00 p.m. · 📞 686 554 8945</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="./index.html">
+        <span class="logo-badge">CV</span>
+        <span>Colegio Vanguardia</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a class="active" href="./index.html">Inicio</a></li>
+        <li><a href="./niveles.html">Niveles</a></li>
+        <li><a href="./contacto.html">Ubicación y Visitas</a></li>
+        <li><a class="btn" href="#visita">Agendar Visita</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill">🎓 Maternal a Secundaria · Mexicali, B.C.</span>
+        <h1>Excelencia académica, disciplina, valores y calidez humana</h1>
+        <p>
+          En <strong>Colegio Vanguardia</strong> acompañamos el desarrollo de tus hijos desde Maternal hasta Secundaria con un modelo educativo integral, instalaciones cuidadas y un equipo docente comprometido.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#visita">Agenda tu visita</a>
+          <a class="btn btn-outline" href="./niveles.html">Conocer niveles educativos</a>
+        </div>
+        <div class="badges">
+          <span class="badge">✓ Maternal y Preescolar</span>
+          <span class="badge">✓ Primaria</span>
+          <span class="badge">✓ Secundaria</span>
+        </div>
+      </div>
+
+      <div class="card" id="visita">
+        <h3 style="margin-bottom: 4px;">Agenda una visita al plantel</h3>
+        <p style="margin-bottom: 14px;">Conoce nuestras instalaciones y modelo educativo por WhatsApp.</p>
+        <form id="visita-form">
+          <div class="form-group">
+            <label for="padre">Nombre del padre, madre o tutor</label>
+            <input type="text" id="padre" required placeholder="Ej. Patricia Hernández" />
+          </div>
+          <div class="form-group">
+            <label for="nivel">Nivel académico de interés</label>
+            <select id="nivel">
+              <option>Maternal</option>
+              <option>Preescolar</option>
+              <option>Primaria</option>
+              <option>Secundaria</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fecha">Fecha sugerida de visita</label>
+            <input type="date" id="fecha" />
+          </div>
+          <div class="form-group">
+            <label for="notas">Dudas o comentarios (opcional)</label>
+            <textarea id="notas" rows="2" placeholder="Edad del alumno, horario o informes de inscripción"></textarea>
+          </div>
+          <button class="btn" type="submit" style="width: 100%;">Solicitar visita por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Formación por etapas de crecimiento</h2>
+        <p>Acompañamiento cercano en cada nivel educativo desde Maternal hasta Secundaria.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">Etapa inicial</span>
+          <h3>Maternal y Preescolar</h3>
+          <p>Estimulación temprana, hábitos saludables, socialización y aprendizaje lúdico en un entorno seguro.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Base académica</span>
+          <h3>Primaria</h3>
+          <p>Consolidación de lectoescritura, pensamiento lógico, disciplina de estudio y formación en valores.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Preparación</span>
+          <h3>Secundaria</h3>
+          <p>Desarrollo de pensamiento crítico, autonomía, responsabilidad y bases sólidas para preparatoria.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>La experiencia Vanguardia</h2>
+        <p>Un entorno formativo que une exigencia académica con cercanía humana.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Excelencia Académica</h3>
+          <p>Seguimiento constante del avance de cada alumno para fortalecer sus habilidades y hábitos de estudio.</p>
+        </div>
+        <div class="card">
+          <h3>Disciplina y Valores</h3>
+          <p>Fomentamos el respeto, la responsabilidad, la convivencia armónica y el compromiso diario.</p>
+        </div>
+        <div class="card">
+          <h3>Calidez Humana</h3>
+          <p>Equipo docente y directivo cercano a las familias en el corazón de Mexicali.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Colegio Vanguardia</h4>
+        <p style="font-size: 0.92rem;">Educación integral de Maternal a Secundaria en Mexicali, B.C.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./niveles.html">Niveles Educativos</a></li>
+          <li><a href="./contacto.html">Ubicación y Visitas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>📞 <a href="tel:+526865548945">686 554 8945</a></li>
+          <li>💬 <a href="https://wa.me/526865548945" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+          <li>🌐 <a href="https://colegiovanguardia.com" target="_blank" rel="noopener">colegiovanguardia.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Dirección</h4>
+        <p style="font-size: 0.9rem;">Av. Francisco I. Madero 1969, Colonia Nueva, 21100 Mexicali, B.C.</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Colegio Vanguardia · Mexicali, Baja California.</div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/526865548945?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20visita%20a%20Colegio%20Vanguardia." target="_blank" rel="noopener">💬 Agendar Visita</a>
+  <script src="./app.js"></script>
+</body>
+</html>
